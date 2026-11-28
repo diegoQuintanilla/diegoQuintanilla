@@ -5,7 +5,7 @@
 ---
 
 ## 🚀 Tecnologías
-- JavaScript
+- JavaScript ES6
 - HTML
 - CSS
 - React
